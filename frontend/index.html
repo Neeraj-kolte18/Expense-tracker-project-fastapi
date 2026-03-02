@@ -1,0 +1,50 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Expense Tracker</h2>
+
+        <div id="auth-section">
+            <h3>Register / Login</h3>
+            <input type="text" id="username" placeholder="Enter Username">
+            <input type="password" id="password" placeholder="Enter Password">
+            <div style="display: flex; gap: 10px;">
+                <button onclick="loginUser()">Login</button>
+                <button onclick="registerUser()" style="background-color: #6c757d;">Register</button>
+            </div>
+        </div>
+
+        <div id="app-section" style="display:none;">
+            <p>User: <strong id="displayUser"></strong> 
+               <button onclick="logout()" style="width:auto; padding:5px 10px; background:red; float:right;">Logout</button>
+            </p>
+            
+            <hr>
+            <h3>Add New Expense</h3>
+            <input type="text" id="title" placeholder="Item Name">
+            <input type="number" id="amount" placeholder="Amount (₹)">
+            <button onclick="addExpense()">Add Expense</button>
+
+            <hr>
+            <button id="totalExpenseBtn" class="total-btn" onclick="loadSettlement()">
+                Calculate Total & Settlement
+            </button>
+
+            <div id="settlementView" style="margin-top:20px;"></div>
+
+            <hr>
+            <h3>History</h3>
+            <div id="myExpenses"></div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

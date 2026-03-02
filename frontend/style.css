@@ -1,0 +1,124 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    background-color: #73baa2;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 450px;
+}
+
+h2, h3 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 25px 0;
+}
+
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    background-color: #007bff;
+    color: white;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+button.total-btn {
+    background-color: #28a745;
+}
+
+button.total-btn:hover {
+    background-color: #218838;
+}
+
+
+#auth-section, #app-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-box {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border-left: 5px solid #007bff;
+}
+
+.expense-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+
+#displayUser {
+    color: #007bff;
+}
+
+.logout-btn {
+    background: #ff4d4d;
+    padding: 5px 10px;
+    font-size: 12px;
+    width: auto;
+    float: right;
+}
+
+.logout-btn:hover {
+    background: #cc0000;
+}
+
+
+span[style*="color:green"] {
+    font-weight: bold;
+    background: #e6ffed;
+    padding: 2px 5px;
+    border-radius: 4px;
+}
+
+span[style*="color:red"] {
+    font-weight: bold;
+    background: #ffeef0;
+    padding: 2px 5px;
+    border-radius: 4px;
+} 
